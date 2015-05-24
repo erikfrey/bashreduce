@@ -17,7 +17,7 @@ It consists of two components,
 
 ## Software dependencies
 
-* bash (Ubuntu - 4.3.11(1), Raspbian - 4.2.37(1))
+* bash (Ubuntu - 4.3.11(1))
  * bash needs to be a login shell of the user who executes ```bred``` and ```xbred```
 * Other Unix tools
  * coreutils 
