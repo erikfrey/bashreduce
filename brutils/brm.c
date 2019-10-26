@@ -14,7 +14,7 @@ void showusage() {
 
 int main(int argc, char * argv[])
 {
-  FILE * pout = stdout;
+  FILE * pout = stdout = NULL;
   int i, col_index;
 
   if (argc < 4)
